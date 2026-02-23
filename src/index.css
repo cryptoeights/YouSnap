@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #ef4444;
+  --color-brand-darkred: #991b1b;
+  --color-bg-dark: #0a0a0a;
+  --color-bg-panel: #141414;
+  --color-bg-panel-light: #1f1f1f;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl;
+  }
+  
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-white/60;
+  }
+  
+  .text-gradient-red {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-red-400 to-red-600;
+  }
+}
+
+@keyframes waveUp {
+  0% {
+    transform: translateY(200px);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-200px);
+    opacity: 0;
+  }
+}
+
+.animate-wave-up {
+  animation: waveUp 6s infinite linear;
+}
+
+.animate-wave-up-delayed {
+  animation: waveUp 6s infinite linear;
+  animation-delay: 3s;
+}
+
+body {
+  @apply bg-[#0a0a0a] text-white font-sans antialiased overflow-x-hidden;
+}
