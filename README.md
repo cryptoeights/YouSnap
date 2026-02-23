@@ -2,7 +2,7 @@
 
 **AI-powered YouTube content remixer.** Scrape any YouTube channel, remix titles with Gemini AI, and recreate thumbnails — including replacing the person in the thumbnail with your own face using Nano Banana Pro.
 
-![YOU-SNAP Landing Page](https://i.imgur.com/placeholder.png)
+![YOU-SNAP Landing Page](https://imgur.com/MQomQQU)
 
 ---
 
